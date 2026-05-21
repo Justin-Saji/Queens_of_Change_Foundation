@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Queens Of Change Foundation</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#">Queens Of Change Foundation</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle dark mode">☀️</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Community / Courage / Change</p>
+        <h1>Empowering women and families to build brighter futures.</h1>
+        <p>
+          Queens Of Change Foundation is an NGO devoted to education,
+          dignity, health, and opportunity for people who need a steady hand
+          and a hopeful path forward.
+        </p>
+        <a class="primary-button" href="#contact">Join Us</a>
+      </div>
+      <figure class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1200&q=80"
+          alt="Volunteers supporting children in a community program">
+      </figure>
+    </section>
+
+    <section class="about" id="about">
+      <div>
+        <p class="section-label">About Us</p>
+        <h2>Small acts of care can change an entire community.</h2>
+      </div>
+      <p>
+        We work with local volunteers, educators, and community leaders to
+        support women, children, and vulnerable families. Through awareness
+        drives, learning support, skill-building programs, and relief
+        initiatives, we help people move from survival toward strength.
+      </p>
+    </section>
+
+    <section class="impact" id="services" aria-label="Services">
+      <article class="impact-card">
+        <span>01</span>
+        <h3>Education Support</h3>
+        <p>Helping children access learning materials, mentoring, and safe spaces to grow.</p>
+      </article>
+      <article class="impact-card">
+        <span>02</span>
+        <h3>Women Empowerment</h3>
+        <p>Creating opportunities for confidence, leadership, skills, and independence.</p>
+      </article>
+      <article class="impact-card">
+        <span>03</span>
+        <h3>Community Care</h3>
+        <p>Responding to everyday needs through health, awareness, and relief initiatives.</p>
+      </article>
+    </section>
+
+    <section class="cta" id="contact">
+      <h2>Be part of the change.</h2>
+      <p>Your time, voice, and support can help another family take the next step.</p>
+      <a class="secondary-button" href="mailto:hello@queensofchange.org">Volunteer Today</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Queens Of Change Foundation. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.theme-toggle');
+
+    toggle.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggle.textContent = '☀️' === toggle.textContent ? '🌙' : '☀️';
+    });
+  </script>
+</body>
+</html>
